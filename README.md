@@ -1,21 +1,23 @@
 # Hi, I'm Amanuel Amare
 
-### Full Stack Developer · Performance Specialist · Software Engineering Student
+### Full-Stack Developer · Performance & Testing · Software Engineering Student
 
-I build **fast, maintainable, and production-oriented web applications** with a strong focus on **React, performance engineering, automated testing, and full-stack development**.
+I build **fast, maintainable, and production-oriented web applications**, with a strong focus on **React, frontend performance, automated testing, and full-stack JavaScript development**.
 
-My work spans from building responsive React applications and optimizing frontend performance to developing REST APIs, authentication systems, database-backed applications, PWAs, and AI-powered features.
+My work ranges from building responsive React interfaces and optimizing frontend performance to developing REST APIs, authentication systems, database-driven applications, PWAs, and AI-integrated features.
 
-I am currently strengthening my backend and system-design skills while exploring **AI engineering and AI-powered applications**.
+I'm continuously improving my backend engineering and system-design skills while exploring **AI engineering and practical AI-powered applications**.
+
+I'm currently looking for a **six-month, full-time software engineering internship** where I can contribute to real projects, learn from experienced developers, and grow as an engineer.
 
 ### Current Focus
 
-* Full-stack development with **React, Node.js, Express, and MongoDB**
-* **React performance** and frontend optimization
-* Automated testing with **Vitest, React Testing Library, and Supertest**
-* Building **AI-powered applications**
-* Backend architecture and API design
-* Learning **TypeScript, Next.js, and system design**
+- Full-stack development with **React, Node.js, Express, and MongoDB**
+- **React performance** and frontend optimization
+- Automated testing with **Vitest, React Testing Library, and Supertest**
+- Backend architecture, REST API design, and authentication
+- Building practical **AI-powered applications**
+- Learning **TypeScript, Next.js, and system design**
 
 ### Engineering Philosophy
 
@@ -31,7 +33,7 @@ I prefer **evidence over hype** — whether that means measuring performance wit
 
 ## Aman Blog — Full-Stack MERN Platform
 
-A production-oriented blogging platform built with **React, Node.js, Express, and MongoDB**, combining content management, authentication, community features, and administration.
+A full-stack blogging platform built with **React, Node.js, Express, and MongoDB**. It combines content publishing, user authentication, community interaction, and administrative tools in one application.
 
 **Engineering highlights:**
 
@@ -53,7 +55,7 @@ A production-oriented blogging platform built with **React, Node.js, Express, an
 
 ## Developer Portfolio — React + AI
 
-A performance-focused developer portfolio designed to showcase my work while demonstrating frontend engineering, testing, and AI integration.
+A performance-focused developer portfolio designed to showcase my work while demonstrating frontend and backend engineering, testing, and AI integration.
 
 **Engineering highlights:**
 
@@ -100,17 +102,17 @@ A production-deployed full-stack platform built for **Wude Coffee House**, combi
 
 ---
 
-## Telegram Academy — PDF Learning Platform
+## Telegram Academy — Telegram Mini App
 
-A Telegram-based learning platform designed around course content and PDF-based educational material.
+A Telegram-based learning platform that brings course materials and PDF learning resources into a familiar messaging environment.
 
-**Highlights:**
+**Engineering highlights:**
 
-* Telegram Mini App integration
-* Student and teacher roles
-* PDF learning workflow
-* Mobile-focused experience
-* Designed for real-world usage rather than a static demo
+- **Telegram Mini App integration:** Web application experience inside Telegram.
+- **Role-based access:** Separate student and teacher experiences.
+- **PDF learning workflow:** Access and interact with educational PDF materials.
+- **Mobile-focused interface:** Designed for use within Telegram on mobile devices.
+- **Telegram integration:** Connects the learning experience with Telegram's platform capabilities.
 
 **Stack:** React · Vite · Tailwind CSS · Telegram Mini Apps
 
@@ -179,7 +181,7 @@ Gemini API · AI-assisted applications · Local Response Routing · Context-Awar
 
 ### Tools & Infrastructure
 
-Git · GitHub · Postman · Figma · MongoDB Atlas · Cloudinary · Vercel · Render · EmailJS
+Git · GitHub · Postman · Figma · MongoDB Atlas · Cloudinary · Vercel · Render · EmailJS · CI and CD · Github actions
 
 ### Currently Exploring
 
@@ -188,19 +190,20 @@ TypeScript · Next.js · Backend Architecture · System Design · AI Engineering
 
 # Engineering Practices
 
-I approach development with an emphasis on **measurable results, maintainability, and reliable user-facing behavior**.
+I approach software development with an emphasis on **measurable results, maintainability, and reliable user-facing behavior**.
 
-* **Performance:** Profile applications with Lighthouse and optimize real bottlenecks
-* **Testing:** Use Vitest, React Testing Library, and Supertest to verify important behavior
-* **Architecture:** Build reusable components and separate application responsibilities
-* **API Development:** Design and integrate REST APIs with validation and authentication
-* **Security:** Use protected routes, JWT sessions, HTTP-only cookies, and backend authorization
-* **PWA:** Work with service workers, caching strategies, installability, and app-like experiences
-* **AI Integration:** Combine application data, local routing, caching, context, and AI models
-* **Debugging:** Investigate root causes instead of relying on temporary fixes
-* **Deployment:** Work with production environments using Vercel, Render, MongoDB Atlas, and Cloudinary
-* **Documentation:** Keep projects structured and documented so they can be understood and maintained
+- **Performance:** Use Lighthouse to identify bottlenecks and measure optimization results.
+- **Testing:** Verify application behavior with Vitest, React Testing Library, and Supertest.
+- **Architecture:** Build reusable components and keep application responsibilities organized.
+- **API Development:** Build and integrate REST APIs with validation, authentication, and authorization.
+- **Security:** Apply protected routes, JWT authentication, HTTP-only cookies, and backend access controls.
+- **PWA Development:** Implement service workers, caching strategies, and installable web experiences.
+- **AI Integration:** Connect application data with AI APIs and build context-aware features with response routing and caching.
+- **Debugging:** Investigate root causes and fix underlying problems rather than relying on temporary workarounds.
+- **Deployment:** Deploy and maintain applications using Vercel, Render, MongoDB Atlas, and Cloudinary.
+- **Documentation:** Keep projects organized and documented to make them easier to understand and maintain.
 
+  
 # GitHub Activity
 
 <p align="center">
@@ -220,7 +223,8 @@ I approach development with an emphasis on **measurable results, maintainability
 ### Education
 
 **BSc in Software Engineering**
-Bahir Dar University · 2025–2029
+
+Bahir Dar University · 2025–2028
 
 ### Professional Training
 
@@ -237,6 +241,7 @@ Bahir Dar University · 2025–2029
 I'm open to opportunities involving **frontend engineering, full-stack development, performance optimization, testing, and AI-powered applications**.
 
 * **Email:** [bdu1600905@bdu.edu.et](mailto:bdu1600905@bdu.edu.et)
+* **Email 2:** [amanuelamare084@gmail.com](mailto:amanuelamare084@gmail.com)
 * **LinkedIn:** https://linkedin.com/in/amanuel-amare-684234372
 * **Portfolio:** https://amanuel-portfolio-flame.vercel.app
 * **GitHub:** https://github.com/amanuel1221
